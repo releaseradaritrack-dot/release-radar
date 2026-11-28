@@ -20043,5 +20043,51 @@
         "detected_at": "2026-11-28T01:07:46.993478Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-11-28T15:05:34.596860Z",
+    "new_titles": [
+      {
+        "id": "movie-1741419",
+        "title": "WWE Survivor Series: WarGames 2026",
+        "release_date": "2026-11-28"
+      },
+      {
+        "id": "movie-1846968",
+        "title": "Kya Thhe?",
+        "release_date": "2026-11-28"
+      },
+      {
+        "id": "movie-1851570",
+        "title": "Samsara",
+        "release_date": "2026-11-28"
+      },
+      {
+        "id": "movie-1596282",
+        "title": "The Friend's House is Here",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "tv-343119",
+        "title": "Men v Food",
+        "release_date": "2026-12-08"
+      },
+      {
+        "id": "tv-330569",
+        "title": "Lumine",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1477319",
+        "title": "Our Fault: London",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1139422",
+        "title": "The Riders",
+        "release_date": "2027-03-25"
+      }
+    ],
+    "date_changes": []
   }
 ]
