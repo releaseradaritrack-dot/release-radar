@@ -20089,5 +20089,64 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-11-28T23:23:51.724216Z",
+    "new_titles": [
+      {
+        "id": "tv-315165",
+        "title": "My Boss I Love You",
+        "release_date": "2026-11-28"
+      },
+      {
+        "id": "movie-1455247",
+        "title": "I See Buildings Fall like Lightning",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "tv-228696",
+        "title": "Karters",
+        "release_date": "2026-12-07"
+      },
+      {
+        "id": "tv-314424",
+        "title": "Grand Hotel by the Sea",
+        "release_date": "2026-12-10"
+      },
+      {
+        "id": "tv-302986",
+        "title": "Your Ground",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-342075",
+        "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "tv-309176",
+        "title": "Are You a Landmine, Chihara-san?",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-276109",
+        "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-300700",
+        "title": "Inherit the Winds",
+        "release_date": "2027-01-10"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-11-28T23:23:51.718001Z"
+      }
+    ]
   }
 ]
