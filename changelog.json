@@ -20189,5 +20189,44 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-11-29T15:06:50.815737Z",
+    "new_titles": [
+      {
+        "id": "movie-1433027",
+        "title": "What Happened to Doris?",
+        "release_date": "2026-09-20"
+      },
+      {
+        "id": "tv-341519",
+        "title": "Solomon and Sheba",
+        "release_date": "2026-12-10"
+      },
+      {
+        "id": "tv-343816",
+        "title": "Animal Oddballs",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-248334",
+        "title": "Portraits of Delusion",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-341080",
+        "title": "A Roadmap to Happiness",
+        "release_date": "2027-03-20"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1115030",
+        "title": "Animal Friends",
+        "old_date": "2027-01-21",
+        "new_date": "2027-01-22",
+        "detected_at": "2026-11-29T15:06:50.810273Z"
+      }
+    ]
   }
 ]
