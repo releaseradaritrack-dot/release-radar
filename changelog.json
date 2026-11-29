@@ -20228,5 +20228,75 @@
         "detected_at": "2026-11-29T15:06:50.810273Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-11-29T23:42:56.834114Z",
+    "new_titles": [
+      {
+        "id": "movie-1395627",
+        "title": "Vrushakarma",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "movie-1436192",
+        "title": "Sarvagunn Sampann",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1831191",
+        "title": "Noir comme neige : Chute libre",
+        "release_date": "2026-12-07"
+      },
+      {
+        "id": "tv-335087",
+        "title": "Visceral",
+        "release_date": "2026-12-13"
+      },
+      {
+        "id": "tv-305156",
+        "title": "Lust",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1234054",
+        "title": "Rafadan Tayfa: Gordion",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "movie-1512010",
+        "title": "Parasomnia",
+        "release_date": "2027-02-25"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1458914",
+        "title": "The Man I Love",
+        "old_date": "2027-01-27",
+        "new_date": "2026-09-04",
+        "detected_at": "2026-11-29T23:42:56.828757Z"
+      },
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2026-12-31",
+        "new_date": "2027-01-01",
+        "detected_at": "2026-11-29T23:42:56.828793Z"
+      },
+      {
+        "id": "movie-1115030",
+        "title": "Animal Friends",
+        "old_date": "2027-01-22",
+        "new_date": "2027-01-21",
+        "detected_at": "2026-11-29T23:42:56.828800Z"
+      },
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-28",
+        "new_date": "2027-01-29",
+        "detected_at": "2026-11-29T23:42:56.828803Z"
+      }
+    ]
   }
 ]
