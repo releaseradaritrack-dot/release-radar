@@ -20298,5 +20298,24 @@
         "detected_at": "2026-11-29T23:42:56.828803Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-11-30T06:22:49.351262Z",
+    "new_titles": [
+      {
+        "id": "tv-337071",
+        "title": "Shin Oishinbo",
+        "release_date": "2027-01-05"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1827344",
+        "title": "Pyaade",
+        "old_date": "2026-12-04",
+        "new_date": "2026-12-11",
+        "detected_at": "2026-11-30T06:22:49.345190Z"
+      }
+    ]
   }
 ]
