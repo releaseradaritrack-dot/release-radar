@@ -20317,5 +20317,79 @@
         "detected_at": "2026-11-30T06:22:49.345190Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-01T01:09:14.551215Z",
+    "new_titles": [
+      {
+        "id": "movie-988124",
+        "title": "Brahmāstra Part Two: Dev",
+        "release_date": "2026-12-01"
+      },
+      {
+        "id": "movie-1739731",
+        "title": "Hello, Parasites!",
+        "release_date": "2026-12-02"
+      },
+      {
+        "id": "movie-1629109",
+        "title": "Unholy Night",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "movie-1732866",
+        "title": "3726 MDPL",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "tv-343119",
+        "title": "Men v Food",
+        "release_date": "2026-12-08"
+      },
+      {
+        "id": "tv-335857",
+        "title": "Kevin and PJ Obsessed",
+        "release_date": "2026-12-12"
+      },
+      {
+        "id": "tv-337372",
+        "title": "Esref Tek",
+        "release_date": "2026-12-15"
+      },
+      {
+        "id": "tv-329249",
+        "title": "The Orange SMP",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "tv-343620",
+        "title": "The Knock",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "tv-342075",
+        "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "movie-814795",
+        "title": "Pierre the Pigeon-Hawk",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-1679358",
+        "title": "Yashraj First Horror Film",
+        "release_date": "2027-03-31"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1198746",
+        "title": "Above the Below",
+        "old_date": "2026-12-02",
+        "new_date": "2026-12-03",
+        "detected_at": "2026-12-01T01:09:14.545247Z"
+      }
+    ]
   }
 ]
