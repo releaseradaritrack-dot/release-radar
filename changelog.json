@@ -20391,5 +20391,108 @@
         "detected_at": "2026-12-01T01:09:14.545247Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-02T01:18:04.720273Z",
+    "new_titles": [
+      {
+        "id": "tv-343625",
+        "title": "Can You Hide... Shaq?",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "tv-334379",
+        "title": "Empress of Flames",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "tv-344047",
+        "title": "Life with the Bakers",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1213227",
+        "title": "Train",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1455247",
+        "title": "I See Buildings Fall like Lightning",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1602653",
+        "title": "A Grand Biltmore Christmas",
+        "release_date": "2026-12-05"
+      },
+      {
+        "id": "movie-797716",
+        "title": "The Magnificent Raiders of Dimension War One",
+        "release_date": "2026-12-06"
+      },
+      {
+        "id": "tv-228696",
+        "title": "Karters",
+        "release_date": "2026-12-07"
+      },
+      {
+        "id": "movie-1566920",
+        "title": "The Apothecary Diaries: The Late Lady's Treasure",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-337982",
+        "title": "Hamal",
+        "release_date": "2026-12-15"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-337071",
+        "title": "Shin Oishinbo",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-325101",
+        "title": "Dengeki Daisy",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-129873",
+        "title": "Ducobu",
+        "release_date": "2027-02-02"
+      },
+      {
+        "id": "tv-343643",
+        "title": "Don't Date Alone with Trisha Paytas",
+        "release_date": "2027-02-04"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1512010",
+        "title": "Parasomnia",
+        "old_date": "2027-02-25",
+        "new_date": "2025-10-21",
+        "detected_at": "2026-12-02T01:18:04.715090Z"
+      },
+      {
+        "id": "tv-302986",
+        "title": "On Your Ground",
+        "old_date": "2026-12-11",
+        "new_date": "2026-12-25",
+        "detected_at": "2026-12-02T01:18:04.715116Z"
+      },
+      {
+        "id": "tv-327107",
+        "title": "Avenida Brasil 2",
+        "old_date": "2027-01-18",
+        "new_date": "2027-01-25",
+        "detected_at": "2026-12-02T01:18:04.715124Z"
+      }
+    ]
   }
 ]
