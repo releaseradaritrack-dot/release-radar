@@ -20494,5 +20494,89 @@
         "detected_at": "2026-12-02T01:18:04.715124Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-03T06:19:01.898517Z",
+    "new_titles": [
+      {
+        "id": "movie-1547917",
+        "title": "Melt My Heart This Christmas",
+        "release_date": "2025-11-23"
+      },
+      {
+        "id": "tv-304083",
+        "title": "Live in This Moment",
+        "release_date": "2026-12-03"
+      },
+      {
+        "id": "movie-1596282",
+        "title": "The Friend's House is Here",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "tv-300451",
+        "title": "Clandestine Mission",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "tv-310818",
+        "title": "Yunchu's Vengeance",
+        "release_date": "2026-12-09"
+      },
+      {
+        "id": "movie-947502",
+        "title": "In Waves",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-335857",
+        "title": "Kevin and PJ Obsessed",
+        "release_date": "2026-12-12"
+      },
+      {
+        "id": "movie-1530062",
+        "title": "Order of the Dragon",
+        "release_date": "2026-12-18"
+      },
+      {
+        "id": "tv-343917",
+        "title": "Whisper Sisters",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-330403",
+        "title": "Into the madness",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-254580",
+        "title": "Scam 2010: The Subrata Roy Saga",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-241709",
+        "title": "THE ONE PIECE",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-814795",
+        "title": "Pierre the Pigeon-Hawk",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-1533611",
+        "title": "The Revenge of La Llorona",
+        "release_date": "2027-02-26"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-29",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-03T06:19:01.892331Z"
+      }
+    ]
   }
 ]
