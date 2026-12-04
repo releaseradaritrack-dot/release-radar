@@ -20689,5 +20689,110 @@
         "detected_at": "2026-12-04T07:32:02.365833Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T20:21:12.619611Z",
+    "new_titles": [
+      {
+        "id": "movie-1433027",
+        "title": "What Happened to Doris?",
+        "release_date": "2026-09-20"
+      },
+      {
+        "id": "movie-1810697",
+        "title": "Killer Twist",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "tv-341831",
+        "title": "Riviersonderend",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-335857",
+        "title": "Kevin and PJ Obsessed",
+        "release_date": "2026-12-12"
+      },
+      {
+        "id": "movie-1628582",
+        "title": "The Beauty and The Beast",
+        "release_date": "2026-12-12"
+      },
+      {
+        "id": "tv-341964",
+        "title": "Kireedam: Vilkkappetta Swapnangal",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "tv-306583",
+        "title": "I Will Always Save You",
+        "release_date": "2026-12-19"
+      },
+      {
+        "id": "tv-331137",
+        "title": "The Secret Diary of Adrian Mole Aged 13¾",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "tv-315722",
+        "title": "InkSpill and Co.",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "movie-1419019",
+        "title": "Dawn of Soengsang",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "movie-1075981",
+        "title": "Visitation",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "tv-344520",
+        "title": "Rise of the Saints",
+        "release_date": "2027-02-07"
+      },
+      {
+        "id": "movie-1537546",
+        "title": "Babies",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1522945",
+        "title": "Hitman",
+        "release_date": "2027-02-26"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1115030",
+        "title": "Animal Friends",
+        "old_date": "2027-01-21",
+        "new_date": "2027-01-22",
+        "detected_at": "2026-12-04T20:21:12.613635Z"
+      },
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-01-28",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-04T20:21:12.613646Z"
+      },
+      {
+        "id": "movie-1466228",
+        "title": "The Comeback King",
+        "old_date": "2027-02-04",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-04T20:21:12.613647Z"
+      },
+      {
+        "id": "movie-1569625",
+        "title": "Mauja Hi Mauja",
+        "old_date": "2026-12-04",
+        "new_date": "2027-02-19",
+        "detected_at": "2026-12-04T20:21:12.613652Z"
+      }
+    ]
   }
 ]
