@@ -20578,5 +20578,116 @@
         "detected_at": "2026-12-03T06:19:01.892331Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T07:32:02.371890Z",
+    "new_titles": [
+      {
+        "id": "movie-1534221",
+        "title": "A Long Winter",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1596658",
+        "title": "Hello Kadhal",
+        "release_date": "2026-12-04"
+      },
+      {
+        "id": "movie-1857055",
+        "title": "Las cinco calaveras",
+        "release_date": "2026-12-05"
+      },
+      {
+        "id": "movie-1528721",
+        "title": "Castration Movie ⅗ Year of the Hyaena",
+        "release_date": "2026-12-06"
+      },
+      {
+        "id": "tv-343689",
+        "title": "Married to the Wind",
+        "release_date": "2026-12-08"
+      },
+      {
+        "id": "tv-322546",
+        "title": "Cruzando destinos: Marruecos en el corazón",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "tv-337982",
+        "title": "Hamal",
+        "release_date": "2026-12-15"
+      },
+      {
+        "id": "tv-316616",
+        "title": "Found Family",
+        "release_date": "2026-12-20"
+      },
+      {
+        "id": "tv-343692",
+        "title": "The Rockstar Who Wants Me",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "movie-1716448",
+        "title": "The Poolrooms",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-338707",
+        "title": "Bad Girls Club: Unfinished Business",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-344414",
+        "title": "Legion of Heroes: Dawn of the Apex — The Series",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1206628",
+        "title": "The Third Parent",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1378746",
+        "title": "The Night of Broken Glass",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1562032",
+        "title": "Father Joe",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "release_date": "2027-03-11"
+      },
+      {
+        "id": "tv-311947",
+        "title": "Kennedy",
+        "release_date": "2027-03-25"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1789518",
+        "title": "The Conjunction",
+        "old_date": "2026-12-03",
+        "new_date": "2026-12-28",
+        "detected_at": "2026-12-04T07:32:02.365808Z"
+      },
+      {
+        "id": "movie-1290000",
+        "title": "Wife & Dog",
+        "old_date": "2027-02-17",
+        "new_date": "2027-02-11",
+        "detected_at": "2026-12-04T07:32:02.365833Z"
+      }
+    ]
   }
 ]
