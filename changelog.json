@@ -20794,5 +20794,126 @@
         "detected_at": "2026-12-04T20:21:12.613652Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-05T06:10:34.893179Z",
+    "new_titles": [
+      {
+        "id": "movie-1523553",
+        "title": "Dark Horse",
+        "release_date": "2026-06-15"
+      },
+      {
+        "id": "movie-797716",
+        "title": "The Magnificent Raiders of Dimension War One",
+        "release_date": "2026-12-06"
+      },
+      {
+        "id": "tv-335849",
+        "title": "Clínica Miranda",
+        "release_date": "2026-12-06"
+      },
+      {
+        "id": "tv-344688",
+        "title": "The Amazing Digital Circus: SIDESHOW",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "movie-1504729",
+        "title": "Athimanoharam",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-344580",
+        "title": "Mark Rober's SCHOOLED!",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-314941",
+        "title": "Retired Personnel Management​",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "movie-1029639",
+        "title": "Billy Knight",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1627840",
+        "title": "Red Zone: Dead City",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "tv-129873",
+        "title": "Ducobu",
+        "release_date": "2027-02-02"
+      },
+      {
+        "id": "movie-1231322",
+        "title": "The Wandering Earth III",
+        "release_date": "2027-02-06"
+      },
+      {
+        "id": "movie-1562032",
+        "title": "Father Joe",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1280095",
+        "title": "Satan's Slaves: Origin",
+        "release_date": "2027-03-05"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1547917",
+        "title": "Melt My Heart This Christmas",
+        "old_date": "2025-11-23",
+        "new_date": "2026-12-10",
+        "detected_at": "2026-12-05T06:10:34.888701Z"
+      },
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-12-05T06:10:34.888719Z"
+      },
+      {
+        "id": "movie-1115030",
+        "title": "Animal Friends",
+        "old_date": "2027-01-22",
+        "new_date": "2027-01-21",
+        "detected_at": "2026-12-05T06:10:34.888725Z"
+      },
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-02-05",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-05T06:10:34.888727Z"
+      },
+      {
+        "id": "movie-1466228",
+        "title": "The Comeback King",
+        "old_date": "2027-02-05",
+        "new_date": "2027-02-04",
+        "detected_at": "2026-12-05T06:10:34.888729Z"
+      },
+      {
+        "id": "movie-1290000",
+        "title": "Wife & Dog",
+        "old_date": "2027-02-11",
+        "new_date": "2027-02-19",
+        "detected_at": "2026-12-05T06:10:34.888732Z"
+      },
+      {
+        "id": "movie-1512010",
+        "title": "Parasomnia",
+        "old_date": "2025-10-21",
+        "new_date": "2027-02-25",
+        "detected_at": "2026-12-05T06:10:34.888734Z"
+      }
+    ]
   }
 ]
