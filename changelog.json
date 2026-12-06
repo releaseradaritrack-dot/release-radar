@@ -21055,5 +21055,44 @@
         "detected_at": "2026-12-05T19:54:25.083824Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T05:56:54.580384Z",
+    "new_titles": [
+      {
+        "id": "movie-1523553",
+        "title": "Dark Horse",
+        "release_date": "2026-06-15"
+      },
+      {
+        "id": "tv-344690",
+        "title": "The Amazing Digital Circus: Sideshow",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "movie-1231322",
+        "title": "The Wandering Earth III",
+        "release_date": "2027-02-06"
+      },
+      {
+        "id": "tv-259878",
+        "title": "Vought Rising",
+        "release_date": "2027-03-03"
+      },
+      {
+        "id": "movie-1290379",
+        "title": "Road House 2",
+        "release_date": "2027-03-31"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-12-06T05:56:54.574132Z"
+      }
+    ]
   }
 ]
