@@ -21094,5 +21094,91 @@
         "detected_at": "2026-12-06T05:56:54.574132Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T15:23:55.641690Z",
+    "new_titles": [
+      {
+        "id": "tv-343642",
+        "title": "You Suck at Dating",
+        "release_date": "2026-12-10"
+      },
+      {
+        "id": "movie-1826761",
+        "title": "Bad Medicine",
+        "release_date": "2026-12-16"
+      },
+      {
+        "id": "tv-329249",
+        "title": "The Orange SMP",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1234054",
+        "title": "Rafadan Tayfa: Gordion",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-315722",
+        "title": "InkSpill and Co.",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-309176",
+        "title": "Are You a Landmine, Chihara-san?",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1378746",
+        "title": "The Night of Broken Glass",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1562032",
+        "title": "Father Joe",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1470198",
+        "title": "Bedford Park",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-1280095",
+        "title": "Satan's Slaves: Origin",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-1139422",
+        "title": "The Riders",
+        "release_date": "2027-03-25"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1466228",
+        "title": "The Comeback King",
+        "old_date": "2027-02-04",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-06T15:23:55.636386Z"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "old_date": "2027-03-11",
+        "new_date": "2027-03-12",
+        "detected_at": "2026-12-06T15:23:55.636407Z"
+      }
+    ]
   }
 ]
