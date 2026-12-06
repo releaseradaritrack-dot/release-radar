@@ -21180,5 +21180,46 @@
         "detected_at": "2026-12-06T15:23:55.636407Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T23:56:49.395320Z",
+    "new_titles": [
+      {
+        "id": "tv-341265",
+        "title": "警是個大佬",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "tv-298802",
+        "title": "Bride of the Barrier Master",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-284751",
+        "title": "The Guy She Was Interested In Wasn't a Guy at All",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1755813",
+        "title": "Shri Ram Janmabhoomi",
+        "release_date": "2027-01-22"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1466228",
+        "title": "The Comeback King",
+        "old_date": "2027-02-05",
+        "new_date": "2027-02-04",
+        "detected_at": "2026-12-06T23:56:49.389996Z"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "old_date": "2027-03-12",
+        "new_date": "2027-03-11",
+        "detected_at": "2026-12-06T23:56:49.390013Z"
+      }
+    ]
   }
 ]
