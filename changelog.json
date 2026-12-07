@@ -21221,5 +21221,34 @@
         "detected_at": "2026-12-06T23:56:49.390013Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-07T07:01:06.488967Z",
+    "new_titles": [
+      {
+        "id": "movie-1794619",
+        "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+        "release_date": "2026-12-07"
+      },
+      {
+        "id": "movie-1863462",
+        "title": "Sapne Kiske",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "tv-296551",
+        "title": "Hirayasumi",
+        "release_date": "2027-01-09"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1421903",
+        "title": "Werwulf",
+        "old_date": "2026-12-24",
+        "new_date": "2026-12-25",
+        "detected_at": "2026-12-07T07:01:06.484518Z"
+      }
+    ]
   }
 ]
