@@ -21333,5 +21333,96 @@
         "detected_at": "2026-12-08T01:19:17.967666Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-08T17:42:11.259597Z",
+    "new_titles": [
+      {
+        "id": "tv-306567",
+        "title": "Recap",
+        "release_date": "2026-12-08"
+      },
+      {
+        "id": "tv-343689",
+        "title": "Married to the Wind",
+        "release_date": "2026-12-08"
+      },
+      {
+        "id": "tv-336108",
+        "title": "Grifters",
+        "release_date": "2026-12-09"
+      },
+      {
+        "id": "movie-1860560",
+        "title": "Ganesh: Dust to Stardust",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-341265",
+        "title": "警是個大佬",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "tv-284200",
+        "title": "Liao Zhai",
+        "release_date": "2026-12-16"
+      },
+      {
+        "id": "movie-1830823",
+        "title": "Gurucharan from Pindi",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "tv-320759",
+        "title": "Hide and See!",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1831010",
+        "title": "The Unbecoming",
+        "release_date": "2026-12-18"
+      },
+      {
+        "id": "tv-310295",
+        "title": "Poser",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-344414",
+        "title": "Legion of Heroes: Dawn of the Apex — The Series",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1439881",
+        "title": "Imposters",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1378746",
+        "title": "The Night of Broken Glass",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1139422",
+        "title": "The Riders",
+        "release_date": "2027-03-25"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1831031",
+        "title": "Under The Turban",
+        "old_date": "2026-12-20",
+        "new_date": "2026-12-17",
+        "detected_at": "2026-12-08T17:42:11.252797Z"
+      },
+      {
+        "id": "movie-1830818",
+        "title": "Echoes of the Herd",
+        "old_date": "2026-12-20",
+        "new_date": "2026-12-19",
+        "detected_at": "2026-12-08T17:42:11.252812Z"
+      }
+    ]
   }
 ]
