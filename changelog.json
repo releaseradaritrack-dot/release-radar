@@ -21529,5 +21529,151 @@
         "detected_at": "2026-12-09T03:16:16.417707Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-09T19:59:56.855275Z",
+    "new_titles": [
+      {
+        "id": "tv-336108",
+        "title": "Grifters",
+        "release_date": "2026-12-09"
+      },
+      {
+        "id": "movie-1433601",
+        "title": "Straight Circle",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "tv-300923",
+        "title": "Swapped",
+        "release_date": "2026-12-11"
+      },
+      {
+        "id": "movie-1824267",
+        "title": "WWE Raw: John Cena Classic",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "movie-1826761",
+        "title": "Bad Medicine",
+        "release_date": "2026-12-16"
+      },
+      {
+        "id": "tv-341985",
+        "title": "OROUQ AL MELH",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "tv-342307",
+        "title": "Kokkai",
+        "release_date": "2026-12-20"
+      },
+      {
+        "id": "movie-1800399",
+        "title": "The Voice Still Carries: The Aimee Mann Story",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "tv-342826",
+        "title": "カリスマ ANIME",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1091227",
+        "title": "Hurricanna",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-321109",
+        "title": "Dad's House",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1450980",
+        "title": "FING!",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1268053",
+        "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-340775",
+        "title": "Ashfall",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1495141",
+        "title": "ghost - end of night",
+        "release_date": "2027-02-11"
+      },
+      {
+        "id": "movie-1479690",
+        "title": "RaftaaR",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "tv-341377",
+        "title": "failed",
+        "release_date": "2027-03-06"
+      },
+      {
+        "id": "movie-920708",
+        "title": "Vāranāsi",
+        "release_date": "2027-04-07"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1628582",
+        "title": "The Beauty and The Beast",
+        "old_date": "2026-12-12",
+        "new_date": "2026-12-11",
+        "detected_at": "2026-12-09T19:59:56.849968Z"
+      },
+      {
+        "id": "movie-1421903",
+        "title": "Werwulf",
+        "old_date": "2026-12-25",
+        "new_date": "2026-12-24",
+        "detected_at": "2026-12-09T19:59:56.849983Z"
+      },
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2026-12-31",
+        "new_date": "2027-01-01",
+        "detected_at": "2026-12-09T19:59:56.849987Z"
+      },
+      {
+        "id": "tv-290825",
+        "title": "The Wanted Man",
+        "old_date": "2027-01-06",
+        "new_date": "2027-01-05",
+        "detected_at": "2026-12-09T19:59:56.849989Z"
+      },
+      {
+        "id": "movie-1440769",
+        "title": "The Beekeeper 2",
+        "old_date": "2027-01-14",
+        "new_date": "2027-01-13",
+        "detected_at": "2026-12-09T19:59:56.849993Z"
+      },
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-28",
+        "new_date": "2027-01-29",
+        "detected_at": "2026-12-09T19:59:56.849997Z"
+      },
+      {
+        "id": "movie-1397972",
+        "title": "Panic Carefully",
+        "old_date": "2027-04-08",
+        "new_date": "2027-04-07",
+        "detected_at": "2026-12-09T19:59:56.850004Z"
+      }
+    ]
   }
 ]
