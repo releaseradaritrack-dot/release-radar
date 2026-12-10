@@ -21675,5 +21675,92 @@
         "detected_at": "2026-12-09T19:59:56.850004Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-10T13:08:35.032671Z",
+    "new_titles": [
+      {
+        "id": "tv-314424",
+        "title": "Grand Hotel by the Sea",
+        "release_date": "2026-12-10"
+      },
+      {
+        "id": "tv-305156",
+        "title": "Lust",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1506509",
+        "title": "You Deserve Each Other",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-317460",
+        "title": "Just the Two of Us",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-338589",
+        "title": "Reign of the Weredragon",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-344520",
+        "title": "Rise of the Saints",
+        "release_date": "2027-02-07"
+      },
+      {
+        "id": "tv-341080",
+        "title": "A Roadmap to Happiness",
+        "release_date": "2027-03-20"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1003596",
+        "title": "Avengers: Doomsday",
+        "old_date": "2026-12-16",
+        "new_date": "2026-12-15",
+        "detected_at": "2026-12-10T13:08:35.026425Z"
+      },
+      {
+        "id": "tv-290825",
+        "title": "The Wanted Man",
+        "old_date": "2027-01-05",
+        "new_date": "2027-01-06",
+        "detected_at": "2026-12-10T13:08:35.026443Z"
+      },
+      {
+        "id": "movie-621304",
+        "title": "Children of Blood and Bone",
+        "old_date": "2027-01-14",
+        "new_date": "2027-01-13",
+        "detected_at": "2026-12-10T13:08:35.026448Z"
+      },
+      {
+        "id": "movie-1480503",
+        "title": "CoComelon: The Movie",
+        "old_date": "2027-02-04",
+        "new_date": "2027-02-19",
+        "detected_at": "2026-12-10T13:08:35.026459Z"
+      },
+      {
+        "id": "movie-1288438",
+        "title": "Godzilla x Kong: Supernova",
+        "old_date": "2027-03-25",
+        "new_date": "2027-03-24",
+        "detected_at": "2026-12-10T13:08:35.026464Z"
+      }
+    ]
   }
 ]
