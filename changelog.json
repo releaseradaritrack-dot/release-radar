@@ -21866,5 +21866,99 @@
         "detected_at": "2026-12-11T08:55:11.025980Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-12T05:10:41.466476Z",
+    "new_titles": [
+      {
+        "id": "movie-1841136",
+        "title": "the eternal sunshine tour",
+        "release_date": "2026-12-12"
+      },
+      {
+        "id": "tv-306583",
+        "title": "I Will Always Save You",
+        "release_date": "2026-12-19"
+      },
+      {
+        "id": "tv-343692",
+        "title": "The Rockstar Who Wants Me",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "movie-1713187",
+        "title": "Thagappan",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1621673",
+        "title": "Sukiyaki",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-344884",
+        "title": "Daniel on Politics",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-276109",
+        "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-330403",
+        "title": "Into the madness",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-339856",
+        "title": "Κανακαρά",
+        "release_date": "2027-01-11"
+      },
+      {
+        "id": "tv-293611",
+        "title": "Excitatio",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1544948",
+        "title": "Holy Father",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1662406",
+        "title": "Octet",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1035190",
+        "title": "The VelociPastor 2",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "tv-332595",
+        "title": "Sonnental",
+        "release_date": "2027-03-01"
+      },
+      {
+        "id": "movie-1736959",
+        "title": "Doraemon: Nobita's Steam-Powered Time Machine",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-347196",
+        "title": "Wolf Creek: Legacy",
+        "release_date": "2027-03-19"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-29",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-12T05:10:41.461127Z"
+      }
+    ]
   }
 ]
