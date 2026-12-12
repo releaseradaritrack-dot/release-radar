@@ -21960,5 +21960,91 @@
         "detected_at": "2026-12-12T05:10:41.461127Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-12T21:37:17.251700Z",
+    "new_titles": [
+      {
+        "id": "movie-1382782",
+        "title": "Chili Finger",
+        "release_date": "2026-03-14"
+      },
+      {
+        "id": "tv-320759",
+        "title": "Hide and See!",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1630464",
+        "title": "Clarissa",
+        "release_date": "2026-12-18"
+      },
+      {
+        "id": "tv-341766",
+        "title": "Dakatiya Bashi",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1494621",
+        "title": "Dada",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-345316",
+        "title": "The Body at the Mansion",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-334591",
+        "title": "SSS-Class Revival Hunter",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345278",
+        "title": "Spam Likely",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1860953",
+        "title": "No Way Home",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-345269",
+        "title": "Transparent Earth",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-343156",
+        "title": "Shinbi House",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "movie-1431162",
+        "title": "Janaadesh – The Broken Verdict",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1422008",
+        "title": "Fucktoys",
+        "release_date": "2027-02-12"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-28",
+        "new_date": "2027-01-29",
+        "detected_at": "2026-12-12T21:37:17.246942Z"
+      },
+      {
+        "id": "movie-1514328",
+        "title": "Wishful Thinking",
+        "old_date": "2027-02-12",
+        "new_date": "2027-02-10",
+        "detected_at": "2026-12-12T21:37:17.246955Z"
+      }
+    ]
   }
 ]
