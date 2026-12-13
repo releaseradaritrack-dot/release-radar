@@ -22046,5 +22046,31 @@
         "detected_at": "2026-12-12T21:37:17.246955Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-13T11:49:07.942271Z",
+    "new_titles": [
+      {
+        "id": "movie-1702318",
+        "title": "A Very Evergreen Christmas",
+        "release_date": "2026-12-13"
+      },
+      {
+        "id": "tv-345606",
+        "title": "Jahaan Tu Le Chale",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1827631",
+        "title": "Navoria",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1450980",
+        "title": "FING!",
+        "release_date": "2027-01-15"
+      }
+    ],
+    "date_changes": []
   }
 ]
