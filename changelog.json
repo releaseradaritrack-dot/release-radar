@@ -22072,5 +22072,94 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-14T03:19:21.218176Z",
+    "new_titles": [
+      {
+        "id": "movie-1433027",
+        "title": "What Happened to Doris?",
+        "release_date": "2026-09-20"
+      },
+      {
+        "id": "tv-342304",
+        "title": "90 Day: Florida",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "tv-344202",
+        "title": "DesNorte",
+        "release_date": "2026-12-14"
+      },
+      {
+        "id": "movie-1300926",
+        "title": "The Angry Birds Movie 3",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "movie-1234054",
+        "title": "Rafadan Tayfa: Gordion",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-341934",
+        "title": "Aquaman",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "movie-1805281",
+        "title": "Kamen Rider Shinobi: Final NinPOW!!!",
+        "release_date": "2026-12-27"
+      },
+      {
+        "id": "tv-326902",
+        "title": "Hometown Amor",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "movie-1853482",
+        "title": "Beckham",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-345547",
+        "title": "The Playroom Gamer Show 2026",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1431057",
+        "title": "Jaan hai tu meri",
+        "release_date": "2027-02-14"
+      },
+      {
+        "id": "movie-1820774",
+        "title": "Last Dance",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1736959",
+        "title": "Doraemon: Nobita's Steam-Powered Time Machine",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-1559269",
+        "title": "Everybody Wants to F*** Me",
+        "release_date": "2027-04-01"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-26",
+        "new_date": "2027-03-25",
+        "detected_at": "2026-12-14T03:19:21.212482Z"
+      }
+    ]
   }
 ]
