@@ -22161,5 +22161,154 @@
         "detected_at": "2026-12-14T03:19:21.212482Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-15T00:38:26.776079Z",
+    "new_titles": [
+      {
+        "id": "tv-341520",
+        "title": "The coxvw season 14",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1395907",
+        "title": "Adhure Hum Adhure Tum",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-344407",
+        "title": "Agaskar",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-341099",
+        "title": "Spirit Circle",
+        "release_date": "2026-12-27"
+      },
+      {
+        "id": "movie-1827631",
+        "title": "Navoria",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1544033",
+        "title": "Asareeri",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-342003",
+        "title": "Pushpak Vimaan",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1029639",
+        "title": "Billy Knight",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-330403",
+        "title": "Into the madness",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-345278",
+        "title": "Spam Likely",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-300700",
+        "title": "Inherit the Winds",
+        "release_date": "2027-01-10"
+      },
+      {
+        "id": "tv-342820",
+        "title": "A pen, Handcuffs, and a Common-Law Marriage",
+        "release_date": "2027-01-10"
+      },
+      {
+        "id": "movie-1804909",
+        "title": "Alone on the Torre",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1677895",
+        "title": "Turpentine",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1321428",
+        "title": "Perfect Girl",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1378736",
+        "title": "The Land of Nod",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1617009",
+        "title": "Scorn",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1657503",
+        "title": "All That Exists",
+        "release_date": "2027-02-05"
+      },
+      {
+        "id": "movie-1705955",
+        "title": "Папины дочки. Свадьбы не будет!",
+        "release_date": "2027-02-11"
+      },
+      {
+        "id": "tv-345306",
+        "title": "Calvin Klein: Inside Out",
+        "release_date": "2027-02-12"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1389765",
+        "title": "Batman: Knightfall Part 2: Knightquest",
+        "old_date": "2026-12-14",
+        "new_date": "2026-12-15",
+        "detected_at": "2026-12-15T00:38:26.771534Z"
+      },
+      {
+        "id": "movie-1492198",
+        "title": "Artificial",
+        "old_date": "2026-12-25",
+        "new_date": "2026-12-15",
+        "detected_at": "2026-12-15T00:38:26.771550Z"
+      },
+      {
+        "id": "movie-1662406",
+        "title": "Octet",
+        "old_date": "2027-01-21",
+        "new_date": "2027-01-23",
+        "detected_at": "2026-12-15T00:38:26.771565Z"
+      },
+      {
+        "id": "movie-1411089",
+        "title": "Shakti Shalini",
+        "old_date": "2027-03-12",
+        "new_date": "2027-03-05",
+        "detected_at": "2026-12-15T00:38:26.771571Z"
+      },
+      {
+        "id": "movie-1569625",
+        "title": "Mauja Hi Mauja",
+        "old_date": "2027-02-19",
+        "new_date": "2027-03-05",
+        "detected_at": "2026-12-15T00:38:26.771572Z"
+      },
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-25",
+        "new_date": "2027-03-26",
+        "detected_at": "2026-12-15T00:38:26.771574Z"
+      }
+    ]
   }
 ]
