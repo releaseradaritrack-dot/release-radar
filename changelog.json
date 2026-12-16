@@ -22310,5 +22310,147 @@
         "detected_at": "2026-12-15T00:38:26.771574Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-16T01:56:24.564917Z",
+    "new_titles": [
+      {
+        "id": "movie-1547917",
+        "title": "Melt My Heart This Christmas",
+        "release_date": "2025-11-23"
+      },
+      {
+        "id": "movie-1523553",
+        "title": "Dark Horse",
+        "release_date": "2026-06-15"
+      },
+      {
+        "id": "movie-1706730",
+        "title": "Hijamat",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1470039",
+        "title": "Kochschule Schwarz",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-332290",
+        "title": "Seeing is Believing: The Story of Narrative Art",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-339776",
+        "title": "Mr.MYSTERY?",
+        "release_date": "2027-01-03"
+      },
+      {
+        "id": "tv-309681",
+        "title": "Historie",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "movie-1853482",
+        "title": "Beckham",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-345343",
+        "title": "bags",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-333592",
+        "title": "From NEET to Peak",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-310456",
+        "title": "The Sticks",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1709589",
+        "title": "Стихия",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1440157",
+        "title": "My Duchess",
+        "release_date": "2027-02-05"
+      },
+      {
+        "id": "movie-1288115",
+        "title": "Red, White & Royal Wedding",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "movie-1820774",
+        "title": "Last Dance",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1533611",
+        "title": "The Revenge of La Llorona",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-347196",
+        "title": "Wolf Creek: Legacy",
+        "release_date": "2027-03-19"
+      },
+      {
+        "id": "movie-1749570",
+        "title": "ENJU",
+        "release_date": "2027-03-26"
+      },
+      {
+        "id": "movie-1559269",
+        "title": "Everybody Wants to F*** Me",
+        "release_date": "2027-04-01"
+      },
+      {
+        "id": "tv-291368",
+        "title": "Wild Things",
+        "release_date": "2027-04-15"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1003596",
+        "title": "Avengers: Doomsday",
+        "old_date": "2026-12-15",
+        "new_date": "2026-12-16",
+        "detected_at": "2026-12-16T01:56:24.560047Z"
+      },
+      {
+        "id": "tv-343816",
+        "title": "Animal Oddballs",
+        "old_date": "2026-12-26",
+        "new_date": "2026-12-27",
+        "detected_at": "2026-12-16T01:56:24.560066Z"
+      },
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-01-28",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-16T01:56:24.560082Z"
+      },
+      {
+        "id": "movie-1522945",
+        "title": "Hitman",
+        "old_date": "2027-02-26",
+        "new_date": "2027-02-19",
+        "detected_at": "2026-12-16T01:56:24.560086Z"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "old_date": "2027-03-10",
+        "new_date": "2027-03-12",
+        "detected_at": "2026-12-16T01:56:24.560089Z"
+      }
+    ]
   }
 ]
