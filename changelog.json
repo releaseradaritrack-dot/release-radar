@@ -22452,5 +22452,106 @@
         "detected_at": "2026-12-16T01:56:24.560089Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-16T16:43:47.976651Z",
+    "new_titles": [
+      {
+        "id": "tv-345917",
+        "title": "OT-8 Mrityulok",
+        "release_date": "2026-12-16"
+      },
+      {
+        "id": "tv-345921",
+        "title": "Tera Hone Wala Hoon",
+        "release_date": "2026-12-18"
+      },
+      {
+        "id": "tv-342075",
+        "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "movie-1824966",
+        "title": "Disney Parks Magical Christmas Day Parade 2026",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "movie-1857943",
+        "title": "We Cry Together",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-327266",
+        "title": "New Born",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-343961",
+        "title": "Manichitrathazhu",
+        "release_date": "2027-01-02"
+      },
+      {
+        "id": "tv-345747",
+        "title": "Ringleader: Vince McMahon and the Dark World of Wrestling",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-344138",
+        "title": "Cafuné",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-345328",
+        "title": "Dan the Donut Man",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1752217",
+        "title": "Leviathan",
+        "release_date": "2027-02-11"
+      },
+      {
+        "id": "movie-1545083",
+        "title": "Bola",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1534061",
+        "title": "The Young People",
+        "release_date": "2027-02-25"
+      },
+      {
+        "id": "movie-1882254",
+        "title": "Arjan Tina",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-1823077",
+        "title": "ラストバケーション",
+        "release_date": "2027-02-27"
+      },
+      {
+        "id": "movie-1881781",
+        "title": "Vanvaas - A Ramayan Story",
+        "release_date": "2027-04-15"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-02-05",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-16T16:43:47.972228Z"
+      },
+      {
+        "id": "movie-1290000",
+        "title": "Wife & Dog",
+        "old_date": "2027-02-11",
+        "new_date": "2027-02-12",
+        "detected_at": "2026-12-16T16:43:47.972240Z"
+      }
+    ]
   }
 ]
