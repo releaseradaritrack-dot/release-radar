@@ -22553,5 +22553,26 @@
         "detected_at": "2026-12-16T16:43:47.972240Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-16T23:46:14.395368Z",
+    "new_titles": [
+      {
+        "id": "movie-1709589",
+        "title": "Стихия",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1820774",
+        "title": "Last Dance",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1749570",
+        "title": "ENJU",
+        "release_date": "2027-03-26"
+      }
+    ],
+    "date_changes": []
   }
 ]
