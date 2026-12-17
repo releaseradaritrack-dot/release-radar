@@ -22633,5 +22633,39 @@
         "detected_at": "2026-12-17T04:45:15.700404Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-17T12:26:06.578470Z",
+    "new_titles": [
+      {
+        "id": "tv-320759",
+        "title": "Hide and See!",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "movie-1852796",
+        "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+        "release_date": "2026-12-18"
+      },
+      {
+        "id": "movie-1695893",
+        "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1846216",
+        "title": "Westchester 5",
+        "release_date": "2027-01-27"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-02-05",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-17T12:26:06.574248Z"
+      }
+    ]
   }
 ]
