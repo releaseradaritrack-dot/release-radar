@@ -22574,5 +22574,64 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-17T04:45:15.705186Z",
+    "new_titles": [
+      {
+        "id": "movie-1433027",
+        "title": "What Happened to Doris?",
+        "release_date": "2026-09-20"
+      },
+      {
+        "id": "movie-1883210",
+        "title": "God Help Us!",
+        "release_date": "2026-12-17"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-342820",
+        "title": "A pen, Handcuffs, and a Common-Law Marriage",
+        "release_date": "2027-01-10"
+      },
+      {
+        "id": "movie-1321428",
+        "title": "Perfect Girl",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1705955",
+        "title": "Папины дочки. Свадьбы не будет!",
+        "release_date": "2027-02-11"
+      },
+      {
+        "id": "movie-347196",
+        "title": "Wolf Creek: Legacy",
+        "release_date": "2027-03-19"
+      },
+      {
+        "id": "movie-1120556",
+        "title": "Cliffhanger",
+        "release_date": "2027-04-14"
+      },
+      {
+        "id": "movie-1828176",
+        "title": "Detective Conan: The Two Great Detectives",
+        "release_date": "2027-04-16"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-01-28",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-17T04:45:15.700404Z"
+      }
+    ]
   }
 ]
