@@ -22768,5 +22768,56 @@
         "detected_at": "2026-12-17T21:48:40.200370Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-18T04:01:46.854428Z",
+    "new_titles": [
+      {
+        "id": "tv-343692",
+        "title": "The Rockstar Who Wants Me",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "movie-1494621",
+        "title": "Dada",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1571460",
+        "title": "INFORMED ENGAGED",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-334361",
+        "title": "What Remains",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-284563",
+        "title": "The Kept Man of the Princess Knight",
+        "release_date": "2027-01-03"
+      },
+      {
+        "id": "tv-344414",
+        "title": "Legion of Heroes: Dawn of the Heroes",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-328525",
+        "title": "Wound & Bandage",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-241709",
+        "title": "THE ONE PIECE",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "tv-344718",
+        "title": "اعتراف",
+        "release_date": "2027-02-08"
+      }
+    ],
+    "date_changes": []
   }
 ]
