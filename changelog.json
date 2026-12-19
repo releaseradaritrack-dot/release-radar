@@ -22997,5 +22997,18 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-19T11:31:24.093389Z",
+    "new_titles": [],
+    "date_changes": [
+      {
+        "id": "movie-1340208",
+        "title": "Karōshi",
+        "old_date": "2027-01-28",
+        "new_date": "2027-02-04",
+        "detected_at": "2026-12-19T11:31:24.087988Z"
+      }
+    ]
   }
 ]
