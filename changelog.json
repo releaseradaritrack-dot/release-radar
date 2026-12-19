@@ -22951,5 +22951,51 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-19T03:57:49.127302Z",
+    "new_titles": [
+      {
+        "id": "tv-342259",
+        "title": "旷野地图加载中",
+        "release_date": "2026-12-19"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-345747",
+        "title": "Ringleader: Vince McMahon and the Dark World of Wrestling",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "movie-1823802",
+        "title": "Unification of Japan 78",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345269",
+        "title": "Transparent Earth",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-333592",
+        "title": "From NEET to Peak",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1559269",
+        "title": "Everybody Wants to F*** Me",
+        "release_date": "2027-04-01"
+      },
+      {
+        "id": "tv-308720",
+        "title": "Kindergarten Wars",
+        "release_date": "2027-04-10"
+      }
+    ],
+    "date_changes": []
   }
 ]
