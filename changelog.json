@@ -23066,5 +23066,66 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-19T20:54:11.552038Z",
+    "new_titles": [
+      {
+        "id": "tv-331137",
+        "title": "The Secret Diary of Adrian Mole Aged 13¾",
+        "release_date": "2026-12-22"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-344413",
+        "title": "Vanity Fair: Notorious",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-317460",
+        "title": "Just the Two of Us",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-306231",
+        "title": "Now That We Draw",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-344138",
+        "title": "Cafuné",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-277556",
+        "title": "The Real Finding Nemo",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-336125",
+        "title": "The Interrogator",
+        "release_date": "2027-02-09"
+      },
+      {
+        "id": "movie-1479852",
+        "title": "Run Amok",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "tv-341167",
+        "title": "Kingdom Of Temptation",
+        "release_date": "2027-04-01"
+      }
+    ],
+    "date_changes": []
   }
 ]
