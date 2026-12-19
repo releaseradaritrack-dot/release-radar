@@ -23010,5 +23010,61 @@
         "detected_at": "2026-12-19T11:31:24.087988Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-19T16:33:49.060559Z",
+    "new_titles": [
+      {
+        "id": "movie-1800399",
+        "title": "The Voice Still Carries: The Aimee Mann Story",
+        "release_date": "2026-12-23"
+      },
+      {
+        "id": "movie-1492198",
+        "title": "Artificial",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "movie-1571460",
+        "title": "INFORMED ENGAGED",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1206628",
+        "title": "The Third Parent",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1000843",
+        "title": "Titanic Ocean",
+        "release_date": "2027-01-28"
+      },
+      {
+        "id": "movie-1747193",
+        "title": "All Money Back My Home",
+        "release_date": "2027-02-03"
+      },
+      {
+        "id": "movie-1657503",
+        "title": "All That Exists",
+        "release_date": "2027-02-05"
+      },
+      {
+        "id": "movie-1533611",
+        "title": "The Revenge of La Llorona",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-1786648",
+        "title": "Abar Dekha Holey...",
+        "release_date": "2027-03-10"
+      },
+      {
+        "id": "movie-1612403",
+        "title": "Jibon Opera",
+        "release_date": "2027-03-10"
+      }
+    ],
+    "date_changes": []
   }
 ]
