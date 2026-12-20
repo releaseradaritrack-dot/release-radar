@@ -779,6 +779,30 @@
       "trailer_url": ""
     },
     {
+      "id": "tv-327266",
+      "tmdb_id": 327266,
+      "type": "series",
+      "industry": "international",
+      "title": "New Born",
+      "original_title": "新生",
+      "release_date": "2026-12-26",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "language": "zh",
+      "synopsis": "Are love and hatred both consequences of our own actions? Arrogant rich kid Zhou Liao relentlessly bullies Qin Zhan, a brilliant student from a poor family. Pushed beyond his limits, Qin Zhan secretly plots revenge and imprisons his former bully. As their roles reverse, Zhou Liao develops an unsettling dependence on Qin Zhan, whose hatred gradually turns into obsessive possessiveness. What begins as revenge draws them into a dangerous relationship, sinking deeper between love and hatred.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dvEAL63B7ypbxJGWf5nio20fE2O.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/iAxic9JXzHOVm3zX8T79zWmuhQc.jpg",
+      "popularity": 3.6957,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
       "id": "tv-343816",
       "tmdb_id": 343816,
       "type": "series",
@@ -1150,27 +1174,6 @@
       "trailer_url": ""
     },
     {
-      "id": "tv-334751",
-      "tmdb_id": 334751,
-      "type": "series",
-      "industry": "hollywood",
-      "title": "Legends",
-      "original_title": "Legends",
-      "release_date": "2027-01-01",
-      "release_time": "",
-      "status": "confirmed",
-      "genres": [],
-      "language": "en",
-      "synopsis": "Follows the cast of \"Sons of Anarchy\" as they reunite at a fan convention after more than a decade, where the line between life and art blurs and the fractured brotherhood faces a real-world threat.",
-      "poster_url": "",
-      "backdrop_url": "",
-      "popularity": 1.2231,
-      "platform": "ott",
-      "source": "TMDB",
-      "official_url": "",
-      "trailer_url": ""
-    },
-    {
       "id": "tv-343917",
       "tmdb_id": 343917,
       "type": "series",
@@ -1188,6 +1191,27 @@
       "poster_url": "",
       "backdrop_url": "",
       "popularity": 1.3607,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
+      "id": "tv-334751",
+      "tmdb_id": 334751,
+      "type": "series",
+      "industry": "hollywood",
+      "title": "Legends",
+      "original_title": "Legends",
+      "release_date": "2027-01-01",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [],
+      "language": "en",
+      "synopsis": "Follows the cast of \"Sons of Anarchy\" as they reunite at a fan convention after more than a decade, where the line between life and art blurs and the fractured brotherhood faces a real-world threat.",
+      "poster_url": "",
+      "backdrop_url": "",
+      "popularity": 1.2231,
       "platform": "ott",
       "source": "TMDB",
       "official_url": "",
@@ -1335,7 +1359,7 @@
       "id": "tv-321956",
       "tmdb_id": 321956,
       "type": "series",
-      "industry": "hollywood",
+      "industry": "international",
       "title": "The Rockford Files",
       "original_title": "The Rockford Files",
       "release_date": "2027-01-02",
@@ -1599,7 +1623,7 @@
       "id": "tv-322079",
       "tmdb_id": 322079,
       "type": "series",
-      "industry": "hollywood",
+      "industry": "international",
       "title": "The Rookie North",
       "original_title": "The Rookie North",
       "release_date": "2027-01-06",
@@ -1710,6 +1734,31 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/k5BvMQBxjpm2QwU9Ddaj9kExna4.jpg",
       "popularity": 6.9691,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
+      "id": "tv-248334",
+      "tmdb_id": 248334,
+      "type": "series",
+      "industry": "international",
+      "title": "Portraits of Delusion",
+      "original_title": "현혹",
+      "release_date": "2027-01-06",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "language": "ko",
+      "synopsis": "In 1935 Gyeongseong, a painter is commissioned to paint a portrait of a captivating woman. As time passes, her true identity and a series of mysterious events are uncovered, and the painter finds himself completely entranced by his subject.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/QMzeizR8N7De1oGYrNpM8eJAkZ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
+      "popularity": 5.2364,
       "platform": "ott",
       "source": "TMDB",
       "official_url": "",
@@ -1860,6 +1909,30 @@
       "trailer_url": ""
     },
     {
+      "id": "tv-342826",
+      "tmdb_id": 342826,
+      "type": "series",
+      "industry": "international",
+      "title": "カリスマ ANIME",
+      "original_title": "カリスマ ANIME",
+      "release_date": "2027-01-07",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "language": "ja",
+      "synopsis": "",
+      "poster_url": "https://image.tmdb.org/t/p/w500/21PXQxzSYy3LgEBvIVkQZK5budv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/pOWMoUPVWRe0Q1ZPUHemBkFPZd6.jpg",
+      "popularity": 5.0297,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
       "id": "tv-276109",
       "tmdb_id": 276109,
       "type": "series",
@@ -1955,6 +2028,29 @@
       "trailer_url": ""
     },
     {
+      "id": "tv-345278",
+      "tmdb_id": 345278,
+      "type": "series",
+      "industry": "hollywood",
+      "title": "Spam Likely",
+      "original_title": "Spam Likely",
+      "release_date": "2027-01-08",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Comedy"
+      ],
+      "language": "en",
+      "synopsis": "There's nothing scarier than a call from an unknown number... unless it's from us.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/idcrBIYecjB9PwwUVPFmUq4Ok8N.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wuHyW04gfHtqnsRQZj3bEkOCrRF.jpg",
+      "popularity": 2.2191,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
       "id": "tv-321109",
       "tmdb_id": 321109,
       "type": "series",
@@ -1973,29 +2069,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/oyZIOyaOSjH5am5Qy7dpD2LrJ0g.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/labHeM2SKq1LpFqETuLzfFHeMMT.jpg",
       "popularity": 1.4446,
-      "platform": "ott",
-      "source": "TMDB",
-      "official_url": "",
-      "trailer_url": ""
-    },
-    {
-      "id": "tv-345278",
-      "tmdb_id": 345278,
-      "type": "series",
-      "industry": "hollywood",
-      "title": "Spam Likely",
-      "original_title": "Spam Likely",
-      "release_date": "2027-01-08",
-      "release_time": "",
-      "status": "confirmed",
-      "genres": [
-        "Comedy"
-      ],
-      "language": "en",
-      "synopsis": "There's nothing scarier than a call from an unknown number... unless it's from us.",
-      "poster_url": "https://image.tmdb.org/t/p/w500/idcrBIYecjB9PwwUVPFmUq4Ok8N.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wuHyW04gfHtqnsRQZj3bEkOCrRF.jpg",
-      "popularity": 2.2191,
       "platform": "ott",
       "source": "TMDB",
       "official_url": "",
@@ -2692,6 +2765,29 @@
       "trailer_url": ""
     },
     {
+      "id": "tv-339776",
+      "tmdb_id": 339776,
+      "type": "series",
+      "industry": "international",
+      "title": "Mr.MYSTERY?",
+      "original_title": "Mr.MYSTERY?",
+      "release_date": "2027-01-17",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Mystery"
+      ],
+      "language": "ja",
+      "synopsis": "A victim-support officer solves mysteries by empathizing with people rather than suspecting them, even though each episode reveals the culprit from the start.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/2EOQ0QXTn0K2mucxgHJLln7yWPO.jpg",
+      "backdrop_url": "",
+      "popularity": 4.1836,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
       "id": "tv-285887",
       "tmdb_id": 285887,
       "type": "series",
@@ -2733,6 +2829,29 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
       "popularity": 7.5468,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
+      "id": "tv-277556",
+      "tmdb_id": 277556,
+      "type": "series",
+      "industry": "hollywood",
+      "title": "The Real Finding Nemo",
+      "original_title": "The Real Finding Nemo",
+      "release_date": "2027-01-21",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "en",
+      "synopsis": "The series will explore dynamics of life on the reef and beyond via a clown fish.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jSPQ2zRkErZfiUQ24L7tG6KKIUU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6JrSNLp23qNDwylfiJEtnxfA1yk.jpg",
+      "popularity": 1.025,
       "platform": "ott",
       "source": "TMDB",
       "official_url": "",
@@ -3604,6 +3723,29 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/axnX6UVo3F5LB6KDKz71Vpmvaq3.jpg",
       "backdrop_url": "",
       "popularity": 4.4198,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
+      "id": "tv-344520",
+      "tmdb_id": 344520,
+      "type": "series",
+      "industry": "hollywood",
+      "title": "Rise of the Saints",
+      "original_title": "Rise of the Saints",
+      "release_date": "2027-02-07",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "en",
+      "synopsis": "Explore how the New Orleans Saints went from a displaced and dejected franchise to the beating heart of a city struggling in the aftermath of Hurricane Katrina, culminating in a historic win in Super Bowl XLIV.",
+      "poster_url": "",
+      "backdrop_url": "",
+      "popularity": 1.0701,
       "platform": "ott",
       "source": "TMDB",
       "official_url": "",
@@ -4963,6 +5105,31 @@
       "trailer_url": ""
     },
     {
+      "id": "tv-320905",
+      "tmdb_id": 320905,
+      "type": "series",
+      "industry": "international",
+      "title": "KAGURABACHI",
+      "original_title": "カグラバチ",
+      "release_date": "2027-04-03",
+      "release_time": "",
+      "status": "confirmed",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "language": "ja",
+      "synopsis": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/fR2wnADwKxS2uWDRxWkJzlfAWdt.jpg",
+      "popularity": 3.696,
+      "platform": "ott",
+      "source": "TMDB",
+      "official_url": "",
+      "trailer_url": ""
+    },
+    {
       "id": "movie-1397972",
       "tmdb_id": 1397972,
       "type": "movie",
@@ -5110,5 +5277,5 @@
       "trailer_url": ""
     }
   ],
-  "updated_at": "2026-12-20T16:52:34.778323Z"
+  "updated_at": "2026-12-20T21:07:48.438675Z"
 }

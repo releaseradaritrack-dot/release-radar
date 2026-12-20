@@ -23257,5 +23257,46 @@
         "detected_at": "2026-12-20T16:52:33.958736Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-20T21:07:47.095804Z",
+    "new_titles": [
+      {
+        "id": "tv-327266",
+        "title": "New Born",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-248334",
+        "title": "Portraits of Delusion",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-342826",
+        "title": "カリスマ ANIME",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-339776",
+        "title": "Mr.MYSTERY?",
+        "release_date": "2027-01-17"
+      },
+      {
+        "id": "tv-277556",
+        "title": "The Real Finding Nemo",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-344520",
+        "title": "Rise of the Saints",
+        "release_date": "2027-02-07"
+      },
+      {
+        "id": "tv-320905",
+        "title": "KAGURABACHI",
+        "release_date": "2027-04-03"
+      }
+    ],
+    "date_changes": []
   }
 ]
