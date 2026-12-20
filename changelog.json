@@ -23156,5 +23156,106 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-20T16:52:33.963987Z",
+    "new_titles": [
+      {
+        "id": "movie-1433027",
+        "title": "What Happened to Doris?",
+        "release_date": "2026-09-20"
+      },
+      {
+        "id": "movie-1820088",
+        "title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+        "release_date": "2026-12-29"
+      },
+      {
+        "id": "tv-332290",
+        "title": "Seeing is Believing: The Story of Narrative Art",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "movie-1619903",
+        "title": "The Unicorn That Said No",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1663823",
+        "title": "Two Christmases, One Lesya",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-337071",
+        "title": "Shin Oishinbo",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-345424",
+        "title": "この世は戦う価値がある",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-345425",
+        "title": "森に眠る魚〜ママ友だった女たち〜",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-339929",
+        "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-345422",
+        "title": "焼肉の女 綾門寺赤奈",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "tv-346014",
+        "title": "The Render",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-327107",
+        "title": "Avenida Brasil 2",
+        "release_date": "2027-01-25"
+      },
+      {
+        "id": "movie-1451238",
+        "title": "Drag",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1407480",
+        "title": "Hidden Hills",
+        "release_date": "2027-03-03"
+      },
+      {
+        "id": "tv-344802",
+        "title": "The Bakers",
+        "release_date": "2027-03-10"
+      },
+      {
+        "id": "tv-345416",
+        "title": "Resident Evil Fragments",
+        "release_date": "2027-03-19"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-12-20T16:52:33.958704Z"
+      },
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-25",
+        "new_date": "2027-03-26",
+        "detected_at": "2026-12-20T16:52:33.958736Z"
+      }
+    ]
   }
 ]
