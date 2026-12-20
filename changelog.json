@@ -23127,5 +23127,18 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-20T03:46:09.642047Z",
+    "new_titles": [],
+    "date_changes": [
+      {
+        "id": "tv-334591",
+        "title": "SSS-Class Revival Hunter",
+        "old_date": "2027-01-06",
+        "new_date": "2027-01-07",
+        "detected_at": "2026-12-20T03:46:09.636018Z"
+      }
+    ]
   }
 ]
