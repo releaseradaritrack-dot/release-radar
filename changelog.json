@@ -23140,5 +23140,21 @@
         "detected_at": "2026-12-20T03:46:09.636018Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-20T11:40:39.636199Z",
+    "new_titles": [
+      {
+        "id": "tv-339856",
+        "title": "Κανακαρά",
+        "release_date": "2027-01-11"
+      },
+      {
+        "id": "movie-1735284",
+        "title": "Lion Queen",
+        "release_date": "2027-02-04"
+      }
+    ],
+    "date_changes": []
   }
 ]
