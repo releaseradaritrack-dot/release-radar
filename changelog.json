@@ -23298,5 +23298,21 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-21T04:05:18.511397Z",
+    "new_titles": [
+      {
+        "id": "tv-309681",
+        "title": "Historie",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-256322",
+        "title": "Motel Transylvania",
+        "release_date": "2027-04-20"
+      }
+    ],
+    "date_changes": []
   }
 ]
