@@ -23314,5 +23314,71 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-21T14:19:20.200690Z",
+    "new_titles": [
+      {
+        "id": "movie-1458914",
+        "title": "The Man I Love",
+        "release_date": "2026-09-04"
+      },
+      {
+        "id": "movie-1470039",
+        "title": "Cookery School Schwarz",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1887804",
+        "title": "Then He Came",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-336768",
+        "title": "Aaj",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-344138",
+        "title": "Cafuné",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "movie-1645468",
+        "title": "Catching Pinecones",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-293611",
+        "title": "Excitatio",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-333592",
+        "title": "From NEET to Peak",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1662406",
+        "title": "Octet",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1485292",
+        "title": "Fleetwood Mac: The Chain",
+        "release_date": "2027-01-28"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "release_date": "2027-03-12"
+      }
+    ],
+    "date_changes": []
   }
 ]
