@@ -23380,5 +23380,74 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-22T00:05:35.677871Z",
+    "new_titles": [
+      {
+        "id": "tv-344609",
+        "title": "Bordet Fanger",
+        "release_date": "2026-12-26"
+      },
+      {
+        "id": "tv-337982",
+        "title": "Hamal",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-345068",
+        "title": "Hotel Lauritz",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345424",
+        "title": "この世は戦う価値がある",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1874718",
+        "title": "What Remains",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1620846",
+        "title": "Ground Game: The Election of Zohran Mamdani",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1655553",
+        "title": "Snow Eight",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1878357",
+        "title": "\"HUNTER×HUNTER\" THE STAGE 4 - Part One",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1700881",
+        "title": "The Ballad from Wednesday to Thursday",
+        "release_date": "2027-02-24"
+      },
+      {
+        "id": "movie-1870103",
+        "title": "Transfervindue",
+        "release_date": "2027-03-04"
+      },
+      {
+        "id": "tv-345416",
+        "title": "Resident Evil Fragments",
+        "release_date": "2027-03-19"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2026-12-31",
+        "new_date": "2027-01-01",
+        "detected_at": "2026-12-22T00:05:35.672509Z"
+      }
+    ]
   }
 ]
