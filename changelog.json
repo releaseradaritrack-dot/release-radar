@@ -23449,5 +23449,31 @@
         "detected_at": "2026-12-22T00:05:35.672509Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-22T13:31:45.662704Z",
+    "new_titles": [
+      {
+        "id": "tv-345315",
+        "title": "Decade of Devotion",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1634124",
+        "title": "Nutmeg & Mistletoe",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-307819",
+        "title": "The Screener",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-345343",
+        "title": "bags",
+        "release_date": "2027-01-21"
+      }
+    ],
+    "date_changes": []
   }
 ]
