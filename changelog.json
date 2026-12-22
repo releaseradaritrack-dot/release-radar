@@ -23475,5 +23475,79 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-22T22:45:47.632569Z",
+    "new_titles": [
+      {
+        "id": "movie-1470039",
+        "title": "Cookery School Schwarz",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-297430",
+        "title": "Purple Dahlia",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1286030",
+        "title": "Apophis 2029",
+        "release_date": "2026-12-30"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "movie-1888603",
+        "title": "Baawri",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-339929",
+        "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1378760",
+        "title": "Painter",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-345711",
+        "title": "Царь — пушка!",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-289549",
+        "title": "Prodigies",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "movie-1533611",
+        "title": "The Revenge of La Llorona",
+        "release_date": "2027-02-26"
+      },
+      {
+        "id": "movie-1389210",
+        "title": "The Double",
+        "release_date": "2027-03-17"
+      },
+      {
+        "id": "tv-298348",
+        "title": "Count My Lies",
+        "release_date": "2027-03-23"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-615121",
+        "title": "The Thomas Crown Affair",
+        "old_date": "2027-03-03",
+        "new_date": "2027-03-05",
+        "detected_at": "2026-12-22T22:45:47.627637Z"
+      }
+    ]
   }
 ]
