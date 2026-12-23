@@ -23636,5 +23636,36 @@
         "detected_at": "2026-12-23T13:09:15.947551Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-23T22:36:20.623400Z",
+    "new_titles": [
+      {
+        "id": "movie-1512010",
+        "title": "Parasomnia",
+        "release_date": "2025-10-21"
+      },
+      {
+        "id": "movie-1822492",
+        "title": "Dakatiya Bashi",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-345068",
+        "title": "Hotel Lauritz",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1407480",
+        "title": "Hidden Hills",
+        "release_date": "2027-03-03"
+      }
+    ],
+    "date_changes": []
   }
 ]
