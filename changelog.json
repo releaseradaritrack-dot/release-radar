@@ -23565,5 +23565,76 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-23T13:09:15.952784Z",
+    "new_titles": [
+      {
+        "id": "movie-1805281",
+        "title": "Kamen Rider Shinobi: Final NinPOW!!!",
+        "release_date": "2026-12-27"
+      },
+      {
+        "id": "tv-332290",
+        "title": "Seeing is Believing: The Story of Narrative Art",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-325101",
+        "title": "Dengeki Daisy",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-337122",
+        "title": "The Palladino Files",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-346153",
+        "title": "The Olewnik Case: A Kidnapping Gone Wrong",
+        "release_date": "2027-01-20"
+      },
+      {
+        "id": "tv-333592",
+        "title": "From NEET to Peak",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-345825",
+        "title": "Freshmen",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "tv-345108",
+        "title": "Hjelp, vi skal på ferie!",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "tv-345817",
+        "title": "Digimon Crest Azul",
+        "release_date": "2027-04-04"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1145110",
+        "title": "King",
+        "old_date": "2026-12-24",
+        "new_date": "2026-12-23",
+        "detected_at": "2026-12-23T13:09:15.947514Z"
+      },
+      {
+        "id": "movie-1397972",
+        "title": "Panic Carefully",
+        "old_date": "2027-04-07",
+        "new_date": "2027-04-09",
+        "detected_at": "2026-12-23T13:09:15.947551Z"
+      }
+    ]
   }
 ]
