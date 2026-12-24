@@ -23767,5 +23767,91 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-24T22:30:22.514839Z",
+    "new_titles": [
+      {
+        "id": "movie-1306500",
+        "title": "Moon Walk",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1234054",
+        "title": "Rafadan Tayfa: Gordion",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-297430",
+        "title": "Purple Dahlia",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-294484",
+        "title": "Us in Wonderland",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-345315",
+        "title": "Decade of Devotion",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "tv-286160",
+        "title": "Whispers of Time",
+        "release_date": "2026-12-28"
+      },
+      {
+        "id": "tv-321826",
+        "title": "武林",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-298754",
+        "title": "Sekiro: No Defeat",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-276109",
+        "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1860785",
+        "title": "Rootless!",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "movie-1544948",
+        "title": "Holy Father",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1664981",
+        "title": "STAN",
+        "release_date": "2027-01-17"
+      },
+      {
+        "id": "movie-1650037",
+        "title": "Rubber Hut",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1511780",
+        "title": "Woman Unknown",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1856104",
+        "title": "If your history was an ache",
+        "release_date": "2027-02-18"
+      },
+      {
+        "id": "movie-920708",
+        "title": "Vāranāsi",
+        "release_date": "2027-04-07"
+      }
+    ],
+    "date_changes": []
   }
 ]
