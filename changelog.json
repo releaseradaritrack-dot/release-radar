@@ -23741,5 +23741,31 @@
         "detected_at": "2026-12-24T04:58:44.947694Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-24T13:17:35.669431Z",
+    "new_titles": [
+      {
+        "id": "tv-346406",
+        "title": "The Seasons Project",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-344413",
+        "title": "Vanity Fair: Notorious",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-346521",
+        "title": "Stacks of Cash",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-346014",
+        "title": "The Render",
+        "release_date": "2027-01-22"
+      }
+    ],
+    "date_changes": []
   }
 ]
