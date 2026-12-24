@@ -23667,5 +23667,79 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-24T04:58:44.953172Z",
+    "new_titles": [
+      {
+        "id": "movie-1642283",
+        "title": "Philosophy of the Porch",
+        "release_date": "2026-12-24"
+      },
+      {
+        "id": "movie-1678548",
+        "title": "The Planets: Death of a Suburban Family",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "movie-1505506",
+        "title": "Rocky Wake",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-346744",
+        "title": "Death Trap",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-345328",
+        "title": "Dan the Donut Man",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1652778",
+        "title": "Operation Tral",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1727230",
+        "title": "Elderwood",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1770836",
+        "title": "Border Diaries",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "tv-289549",
+        "title": "Prodigies",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "movie-1874411",
+        "title": "Consumidor Final",
+        "release_date": "2027-02-18"
+      },
+      {
+        "id": "movie-949397",
+        "title": "Moving Bangladesh",
+        "release_date": "2027-03-10"
+      },
+      {
+        "id": "movie-1847695",
+        "title": "全領域異常解決室　スセリビメノミコト",
+        "release_date": "2027-04-23"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1380163",
+        "title": "Pendulum",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-12-24T04:58:44.947694Z"
+      }
+    ]
   }
 ]
