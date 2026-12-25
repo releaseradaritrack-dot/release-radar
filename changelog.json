@@ -23960,5 +23960,109 @@
         "detected_at": "2026-12-25T13:06:17.459277Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-25T22:29:55.877045Z",
+    "new_titles": [
+      {
+        "id": "movie-1318314",
+        "title": "Irandu Vaanam",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-294442",
+        "title": "Blooming",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-327294",
+        "title": "Committed",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "movie-1533741",
+        "title": "Kaaka",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "tv-248419",
+        "title": "Anali",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "tv-342613",
+        "title": "Grown Ups",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "movie-1873055",
+        "title": "This Little Time We Have",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1677895",
+        "title": "Turpentine",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1669921",
+        "title": "Little One",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-311714",
+        "title": "Gold Digger",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1845616",
+        "title": "Sunny",
+        "release_date": "2027-01-26"
+      },
+      {
+        "id": "tv-343874",
+        "title": "No Nitle",
+        "release_date": "2027-02-08"
+      },
+      {
+        "id": "movie-1495141",
+        "title": "ghost - end of night",
+        "release_date": "2027-02-11"
+      },
+      {
+        "id": "movie-1882994",
+        "title": "Beats and Batters",
+        "release_date": "2027-02-13"
+      },
+      {
+        "id": "tv-314942",
+        "title": "The Office Worker Who Sees Fate",
+        "release_date": "2027-02-15"
+      },
+      {
+        "id": "movie-1619315",
+        "title": "Medalist Movie",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "tv-307705",
+        "title": "Code Geass: Aspar the Star Chaser",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-1534061",
+        "title": "The Young People",
+        "release_date": "2027-08-20"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-615121",
+        "title": "The Thomas Crown Affair",
+        "old_date": "2027-03-03",
+        "new_date": "2027-03-05",
+        "detected_at": "2026-12-25T22:29:55.872584Z"
+      }
+    ]
   }
 ]
