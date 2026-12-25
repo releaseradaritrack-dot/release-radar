@@ -23853,5 +23853,63 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-25T04:45:34.001568Z",
+    "new_titles": [
+      {
+        "id": "movie-1726370",
+        "title": "The Greatest Showdown",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-345425",
+        "title": "森に眠る魚〜ママ友だった女たち〜",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1321883",
+        "title": "In a Violent Nature: Part 2",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1711124",
+        "title": "The Intro",
+        "release_date": "2027-02-14"
+      },
+      {
+        "id": "movie-1389210",
+        "title": "The Double",
+        "release_date": "2027-03-17"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1532239",
+        "title": "Chiranjeevi Hanuman: The Eternal",
+        "old_date": "2026-12-25",
+        "new_date": "2027-02-05",
+        "detected_at": "2026-12-25T04:45:33.997108Z"
+      },
+      {
+        "id": "movie-615121",
+        "title": "The Thomas Crown Affair",
+        "old_date": "2027-03-05",
+        "new_date": "2027-03-03",
+        "detected_at": "2026-12-25T04:45:33.997117Z"
+      },
+      {
+        "id": "movie-1397972",
+        "title": "Panic Carefully",
+        "old_date": "2027-04-09",
+        "new_date": "2027-04-07",
+        "detected_at": "2026-12-25T04:45:33.997121Z"
+      }
+    ]
   }
 ]
