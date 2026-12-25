@@ -23911,5 +23911,54 @@
         "detected_at": "2026-12-25T04:45:33.997121Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-25T13:06:17.465538Z",
+    "new_titles": [
+      {
+        "id": "movie-1579433",
+        "title": "Mission: Cross 2",
+        "release_date": "2026-12-25"
+      },
+      {
+        "id": "tv-309327",
+        "title": "Abilene",
+        "release_date": "2027-01-03"
+      },
+      {
+        "id": "tv-344884",
+        "title": "Daniel on Politics",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-345269",
+        "title": "Transparent Earth",
+        "release_date": "2027-01-13"
+      },
+      {
+        "id": "tv-346153",
+        "title": "The Olewnik Case: A Kidnapping Gone Wrong",
+        "release_date": "2027-01-20"
+      },
+      {
+        "id": "tv-343286",
+        "title": "青萍",
+        "release_date": "2027-02-14"
+      },
+      {
+        "id": "tv-324645",
+        "title": "Power Book VI: Legacy",
+        "release_date": "2027-03-22"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1397972",
+        "title": "Panic Carefully",
+        "old_date": "2027-04-07",
+        "new_date": "2027-04-09",
+        "detected_at": "2026-12-25T13:06:17.459277Z"
+      }
+    ]
   }
 ]
