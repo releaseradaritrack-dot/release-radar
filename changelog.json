@@ -24148,5 +24148,44 @@
         "detected_at": "2026-12-26T04:43:12.725809Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-26T12:29:27.980263Z",
+    "new_titles": [
+      {
+        "id": "tv-346891",
+        "title": "Making Magic",
+        "release_date": "2026-12-28"
+      },
+      {
+        "id": "tv-346325",
+        "title": "Rescue 911 (2026)",
+        "release_date": "2026-12-28"
+      },
+      {
+        "id": "tv-344413",
+        "title": "Vanity Fair: Notorious",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345825",
+        "title": "Freshmen",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1812681",
+        "title": "Bartu Barut",
+        "release_date": "2027-03-05"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-615121",
+        "title": "The Thomas Crown Affair",
+        "old_date": "2027-03-05",
+        "new_date": "2027-03-03",
+        "detected_at": "2026-12-26T12:29:27.972640Z"
+      }
+    ]
   }
 ]
