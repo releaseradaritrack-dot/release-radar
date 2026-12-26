@@ -24187,5 +24187,109 @@
         "detected_at": "2026-12-26T12:29:27.972640Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-26T21:25:14.377479Z",
+    "new_titles": [
+      {
+        "id": "movie-1805281",
+        "title": "Kamen Rider Shinobi: Final NinPOW!!!",
+        "release_date": "2026-12-27"
+      },
+      {
+        "id": "tv-341099",
+        "title": "Spirit Circle",
+        "release_date": "2026-12-27"
+      },
+      {
+        "id": "tv-344757",
+        "title": "Ígéret",
+        "release_date": "2026-12-28"
+      },
+      {
+        "id": "tv-324599",
+        "title": "Tales of Matsurika: The Girl Who Never Forgets",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-345637",
+        "title": "週刊連載Fの大罪",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1091227",
+        "title": "Hurricanna",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-345418",
+        "title": "SMELLOCK～スメロック 香察事件譚～",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-325101",
+        "title": "Dengeki Daisy",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-300700",
+        "title": "Inherit the Winds",
+        "release_date": "2027-01-10"
+      },
+      {
+        "id": "tv-342820",
+        "title": "A pen, Handcuffs, and a Common-Law Marriage",
+        "release_date": "2027-01-10"
+      },
+      {
+        "id": "movie-1450980",
+        "title": "FING!",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-293611",
+        "title": "Excitatio",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1675781",
+        "title": "Mate's Rate",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1625783",
+        "title": "Relentless",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1546957",
+        "title": "Full Moon",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1485292",
+        "title": "Fleetwood Mac: The Chain",
+        "release_date": "2027-01-28"
+      },
+      {
+        "id": "movie-1231322",
+        "title": "The Wandering Earth III",
+        "release_date": "2027-02-06"
+      },
+      {
+        "id": "movie-1514328",
+        "title": "Wishful Thinking",
+        "release_date": "2027-02-10"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "old_date": "2027-03-12",
+        "new_date": "2027-03-10",
+        "detected_at": "2026-12-26T21:25:14.371255Z"
+      }
+    ]
   }
 ]
