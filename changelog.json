@@ -24064,5 +24064,89 @@
         "detected_at": "2026-12-25T22:29:55.872584Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-26T04:43:12.731255Z",
+    "new_titles": [
+      {
+        "id": "movie-1512010",
+        "title": "Parasomnia",
+        "release_date": "2025-10-21"
+      },
+      {
+        "id": "tv-314941",
+        "title": "Retired Personnel Management​",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "movie-1627840",
+        "title": "Red Zone: Dead City",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "movie-1664981",
+        "title": "STAN",
+        "release_date": "2027-01-17"
+      },
+      {
+        "id": "tv-346014",
+        "title": "The Render",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1878357",
+        "title": "\"HUNTER×HUNTER\" THE STAGE 4 - Part One",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1727230",
+        "title": "Elderwood",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "tv-301385",
+        "title": "Sira",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1866942",
+        "title": "Xylophagus",
+        "release_date": "2027-01-30"
+      },
+      {
+        "id": "movie-1870103",
+        "title": "Transfervindue",
+        "release_date": "2027-03-04"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "release_date": "2027-03-12"
+      },
+      {
+        "id": "movie-1389210",
+        "title": "The Double",
+        "release_date": "2027-03-17"
+      },
+      {
+        "id": "movie-1821822",
+        "title": "Uhi Timro...",
+        "release_date": "2027-04-14"
+      },
+      {
+        "id": "tv-316142",
+        "title": "A Grand Experiment in Participation",
+        "release_date": "2027-04-25"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1397972",
+        "title": "Panic Carefully",
+        "old_date": "2027-04-09",
+        "new_date": "2027-04-07",
+        "detected_at": "2026-12-26T04:43:12.725809Z"
+      }
+    ]
   }
 ]
