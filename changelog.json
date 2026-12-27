@@ -24291,5 +24291,21 @@
         "detected_at": "2026-12-26T21:25:14.371255Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-27T04:29:20.901248Z",
+    "new_titles": [
+      {
+        "id": "tv-340642",
+        "title": "Asking for a Friend",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "tv-303655",
+        "title": "My Ghostly Running Mate",
+        "release_date": "2027-01-16"
+      }
+    ],
+    "date_changes": []
   }
 ]
