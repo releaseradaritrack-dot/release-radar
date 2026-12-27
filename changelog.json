@@ -24318,5 +24318,101 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-27T21:54:22.673837Z",
+    "new_titles": [
+      {
+        "id": "tv-284563",
+        "title": "The Kept Man of the Princess Knight",
+        "release_date": "2027-01-03"
+      },
+      {
+        "id": "tv-327294",
+        "title": "Committed",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-298802",
+        "title": "Bride of the Barrier Master",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-299258",
+        "title": "Tainted",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1608560",
+        "title": "Dirty Angel",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1838881",
+        "title": "Ainsley McGregor Mysteries: A Case for the Model Maker",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1664981",
+        "title": "STAN",
+        "release_date": "2027-01-17"
+      },
+      {
+        "id": "movie-1755669",
+        "title": "The Shakes",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1544904",
+        "title": "Kate Might Die",
+        "release_date": "2027-01-26"
+      },
+      {
+        "id": "movie-1511780",
+        "title": "Woman Unknown",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "tv-289549",
+        "title": "Prodigies",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "movie-1562032",
+        "title": "Father Joe",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1633794",
+        "title": "Patlabor EZY File 3",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-1559269",
+        "title": "Everybody Wants to F*** Me",
+        "release_date": "2027-04-01"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-29",
+        "new_date": "2027-01-28",
+        "detected_at": "2026-12-27T21:54:22.668664Z"
+      },
+      {
+        "id": "movie-1487395",
+        "title": "The Chosen Crucifixion",
+        "old_date": "2027-03-10",
+        "new_date": "2027-03-12",
+        "detected_at": "2026-12-27T21:54:22.668685Z"
+      }
+    ]
   }
 ]
