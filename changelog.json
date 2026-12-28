@@ -24414,5 +24414,34 @@
         "detected_at": "2026-12-27T21:54:22.668685Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-28T04:55:03.502897Z",
+    "new_titles": [
+      {
+        "id": "tv-330569",
+        "title": "Lumine",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-342826",
+        "title": "カリスマ ANIME",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-345343",
+        "title": "bags",
+        "release_date": "2027-01-21"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "tv-248172",
+        "title": "Baywatch",
+        "old_date": "2027-01-06",
+        "new_date": "2027-01-03",
+        "detected_at": "2026-12-28T04:55:03.497481Z"
+      }
+    ]
   }
 ]
