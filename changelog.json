@@ -24443,5 +24443,81 @@
         "detected_at": "2026-12-28T04:55:03.497481Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-28T15:39:23.725398Z",
+    "new_titles": [
+      {
+        "id": "movie-1382782",
+        "title": "Chili Finger",
+        "release_date": "2026-03-14"
+      },
+      {
+        "id": "tv-346406",
+        "title": "The Seasons Project",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-346521",
+        "title": "Stacks of Cash",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1890369",
+        "title": "Gay Guy Straight Guy Situation",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "movie-1868482",
+        "title": "Transcendent",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1321428",
+        "title": "Perfect Girl",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-345328",
+        "title": "Dan the Donut Man",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-315779",
+        "title": "Synaptic Romance",
+        "release_date": "2027-01-25"
+      },
+      {
+        "id": "tv-327107",
+        "title": "Avenida Brasil 2",
+        "release_date": "2027-01-25"
+      },
+      {
+        "id": "tv-241709",
+        "title": "THE ONE PIECE",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "movie-1514328",
+        "title": "Wishful Thinking",
+        "release_date": "2027-02-10"
+      },
+      {
+        "id": "movie-1680650",
+        "title": "Loving Dory",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "tv-320905",
+        "title": "KAGURABACHI",
+        "release_date": "2027-04-03"
+      },
+      {
+        "id": "movie-1381087",
+        "title": "Monitor",
+        "release_date": "2027-04-16"
+      }
+    ],
+    "date_changes": []
   }
 ]
