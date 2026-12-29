@@ -24619,5 +24619,81 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-29T23:07:36.851970Z",
+    "new_titles": [
+      {
+        "id": "tv-346479",
+        "title": "Off-Air Secrets",
+        "release_date": "2027-01-02"
+      },
+      {
+        "id": "tv-284563",
+        "title": "The Kept Man of the Princess Knight",
+        "release_date": "2027-01-03"
+      },
+      {
+        "id": "tv-314941",
+        "title": "Retired Personnel Management​",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-327294",
+        "title": "Committed",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-306231",
+        "title": "Now That We Draw",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "movie-1533741",
+        "title": "Kaaka",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "movie-1873040",
+        "title": "Because the Night",
+        "release_date": "2027-01-25"
+      },
+      {
+        "id": "tv-241709",
+        "title": "THE ONE PIECE",
+        "release_date": "2027-02-04"
+      },
+      {
+        "id": "tv-332595",
+        "title": "Sonnental",
+        "release_date": "2027-03-01"
+      },
+      {
+        "id": "movie-1633794",
+        "title": "Patlabor EZY File 3",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "tv-345416",
+        "title": "Resident Evil Fragments",
+        "release_date": "2027-03-19"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1321883",
+        "title": "In a Violent Nature: Part 2",
+        "old_date": "2027-02-12",
+        "new_date": "2027-02-04",
+        "detected_at": "2026-12-29T23:07:36.844747Z"
+      },
+      {
+        "id": "movie-1290000",
+        "title": "Wife & Dog",
+        "old_date": "2027-02-12",
+        "new_date": "2027-02-11",
+        "detected_at": "2026-12-29T23:07:36.844759Z"
+      }
+    ]
   }
 ]
