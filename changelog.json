@@ -24519,5 +24519,64 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-29T01:30:51.095575Z",
+    "new_titles": [
+      {
+        "id": "movie-1294380",
+        "title": "Seven O'Clock Breakfast Club for the Brokenhearted",
+        "release_date": "2026-12-30"
+      },
+      {
+        "id": "tv-317311",
+        "title": "Everlasting Light",
+        "release_date": "2026-12-30"
+      },
+      {
+        "id": "movie-1399459",
+        "title": "Eurotrash",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-330569",
+        "title": "Lumine",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-344884",
+        "title": "Daniel on Politics",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-276109",
+        "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-309681",
+        "title": "Historie",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "movie-1429769",
+        "title": "Violence Violence",
+        "release_date": "2027-01-23"
+      },
+      {
+        "id": "movie-1177369",
+        "title": "The Legend of Zelda",
+        "release_date": "2027-04-28"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-26",
+        "new_date": "2027-03-25",
+        "detected_at": "2026-12-29T01:30:51.090017Z"
+      }
+    ]
   }
 ]
