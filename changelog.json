@@ -24578,5 +24578,46 @@
         "detected_at": "2026-12-29T01:30:51.090017Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-29T14:35:53.237359Z",
+    "new_titles": [
+      {
+        "id": "movie-1523553",
+        "title": "Dark Horse",
+        "release_date": "2026-06-15"
+      },
+      {
+        "id": "tv-345463",
+        "title": "Pranvomra",
+        "release_date": "2026-12-30"
+      },
+      {
+        "id": "movie-1288248",
+        "title": "Trüebadour",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1886332",
+        "title": "Khuligan",
+        "release_date": "2027-01-19"
+      },
+      {
+        "id": "tv-345343",
+        "title": "bags",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1880322",
+        "title": "Intellectual Power",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1451238",
+        "title": "Drag",
+        "release_date": "2027-01-29"
+      }
+    ],
+    "date_changes": []
   }
 ]
