@@ -24711,5 +24711,31 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-30T13:42:49.709603Z",
+    "new_titles": [
+      {
+        "id": "tv-332290",
+        "title": "Seeing is Believing: The Story of Narrative Art",
+        "release_date": "2026-12-31"
+      },
+      {
+        "id": "tv-337733",
+        "title": "The Fledgling Demon Lord's Starter Shop",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-306935",
+        "title": "Love's Echoes",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1424984",
+        "title": "Circle",
+        "release_date": "2027-01-29"
+      }
+    ],
+    "date_changes": []
   }
 ]
