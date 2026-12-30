@@ -24695,5 +24695,21 @@
         "detected_at": "2026-12-29T23:07:36.844759Z"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-30T05:03:08.935765Z",
+    "new_titles": [
+      {
+        "id": "tv-322407",
+        "title": "Park Hanhoo's Manager",
+        "release_date": "2026-12-30"
+      },
+      {
+        "id": "tv-316142",
+        "title": "A Grand Experiment in Participation",
+        "release_date": "2027-04-25"
+      }
+    ],
+    "date_changes": []
   }
 ]
