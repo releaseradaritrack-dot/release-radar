@@ -24882,5 +24882,54 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-31T13:56:03.684397Z",
+    "new_titles": [
+      {
+        "id": "tv-330569",
+        "title": "Lumine",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-330403",
+        "title": "Into the madness",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1533741",
+        "title": "Kaaka",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "tv-303655",
+        "title": "My Ghostly Running Mate",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "tv-347159",
+        "title": "The Sandbox: OIIA OIIA Spinning Cat",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "tv-345328",
+        "title": "Dan the Donut Man",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1894033",
+        "title": "The Sound of Silence",
+        "release_date": "2027-01-23"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1619903",
+        "title": "The Unicorn That Said No",
+        "old_date": "2027-01-01",
+        "new_date": "2026-12-31",
+        "detected_at": "2026-12-31T13:56:03.678989Z"
+      }
+    ]
   }
 ]
