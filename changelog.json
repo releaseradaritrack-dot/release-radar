@@ -24737,5 +24737,139 @@
       }
     ],
     "date_changes": []
+  },
+  {
+    "run_at": "2026-12-31T00:01:55.930199Z",
+    "new_titles": [
+      {
+        "id": "movie-1837082",
+        "title": "NO MERCY",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-299258",
+        "title": "Tainted",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345068",
+        "title": "Hotel Lauritz",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "tv-345637",
+        "title": "週刊連載Fの大罪",
+        "release_date": "2027-01-06"
+      },
+      {
+        "id": "movie-1890136",
+        "title": "Otithi",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-314118",
+        "title": "Isshiki-san Wants to Know Love",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "tv-309176",
+        "title": "Are You a Jirai Girl, Chihara-san?",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "tv-325101",
+        "title": "Dengeki Daisy",
+        "release_date": "2027-01-09"
+      },
+      {
+        "id": "tv-306625",
+        "title": "Write You Again",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "tv-303655",
+        "title": "My Ghostly Running Mate",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1518403",
+        "title": "Air Bud Returns",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1887142",
+        "title": "アイカツスターズ！～星々のProgress～",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1579408",
+        "title": "Crashout",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1755669",
+        "title": "The Shakes",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "movie-1667507",
+        "title": "Sebelum Tiga Puluh",
+        "release_date": "2027-01-28"
+      },
+      {
+        "id": "movie-1378746",
+        "title": "The Night of Broken Glass",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1562032",
+        "title": "Father Joe",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1804959",
+        "title": "Goldhaana",
+        "release_date": "2027-02-12"
+      },
+      {
+        "id": "movie-1642467",
+        "title": "Nikitha",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-347196",
+        "title": "Wolf Creek: Legacy",
+        "release_date": "2027-03-19"
+      },
+      {
+        "id": "tv-320905",
+        "title": "KAGURABACHI",
+        "release_date": "2027-04-03"
+      },
+      {
+        "id": "tv-345817",
+        "title": "Digimon Crest Azul",
+        "release_date": "2027-04-04"
+      },
+      {
+        "id": "movie-1381087",
+        "title": "Monitor",
+        "release_date": "2027-04-16"
+      },
+      {
+        "id": "movie-453989",
+        "title": "Tu Meri Zindagi Hai",
+        "release_date": "2027-04-30"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "tv-346014",
+        "title": "The Render",
+        "old_date": "2027-01-22",
+        "new_date": "2027-03-20",
+        "detected_at": "2026-12-31T00:01:55.922754Z"
+      }
+    ]
   }
 ]
