@@ -25027,5 +25027,66 @@
         "detected_at": "2026-12-31T23:11:16.007424Z"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-01T05:31:19.347000Z",
+    "new_titles": [
+      {
+        "id": "tv-344884",
+        "title": "Daniel on Politics",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-327294",
+        "title": "Committed",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "movie-1675781",
+        "title": "Mate's Rate",
+        "release_date": "2027-01-21"
+      },
+      {
+        "id": "movie-1887142",
+        "title": "アイカツスターズ！～星々のProgress～",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1888942",
+        "title": "Zero Degree",
+        "release_date": "2027-01-29"
+      },
+      {
+        "id": "movie-1440157",
+        "title": "My Duchess",
+        "release_date": "2027-02-05"
+      },
+      {
+        "id": "movie-1654025",
+        "title": "Driving Europe",
+        "release_date": "2027-03-18"
+      },
+      {
+        "id": "movie-1381087",
+        "title": "Monitor",
+        "release_date": "2027-04-16"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-615121",
+        "title": "The Thomas Crown Affair",
+        "old_date": "2027-03-05",
+        "new_date": "2027-03-03",
+        "detected_at": "2027-01-01T05:31:19.339370Z"
+      },
+      {
+        "id": "movie-1306322",
+        "title": "Spaceballs: The New One",
+        "old_date": "2027-04-23",
+        "new_date": "2027-04-22",
+        "detected_at": "2027-01-01T05:31:19.339391Z"
+      }
+    ]
   }
 ]
