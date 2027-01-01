@@ -25184,5 +25184,64 @@
         "detected_at": "2027-01-01T14:32:35.192817Z"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-01T23:16:31.563254Z",
+    "new_titles": [
+      {
+        "id": "tv-346479",
+        "title": "Off-Air Secrets",
+        "release_date": "2027-01-02"
+      },
+      {
+        "id": "tv-346156",
+        "title": "House of Poisonous Envy",
+        "release_date": "2027-01-12"
+      },
+      {
+        "id": "tv-346620",
+        "title": "Good daughter, Gubok",
+        "release_date": "2027-01-18"
+      },
+      {
+        "id": "movie-1579408",
+        "title": "Crashout",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "tv-274663",
+        "title": "The Prince",
+        "release_date": "2027-02-08"
+      },
+      {
+        "id": "tv-346528",
+        "title": "DONOR",
+        "release_date": "2027-02-25"
+      },
+      {
+        "id": "tv-307705",
+        "title": "Code Geass: Aspar the Star Chaser",
+        "release_date": "2027-03-05"
+      },
+      {
+        "id": "movie-920708",
+        "title": "Vāranāsi",
+        "release_date": "2027-04-07"
+      },
+      {
+        "id": "movie-1220552",
+        "title": "The Eminence in Shadow: Lost Echoes",
+        "release_date": "2027-05-01"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1268053",
+        "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+        "old_date": "2027-01-21",
+        "new_date": "2027-03-05",
+        "detected_at": "2027-01-01T23:16:31.556803Z"
+      }
+    ]
   }
 ]
