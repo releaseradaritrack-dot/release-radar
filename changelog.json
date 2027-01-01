@@ -25088,5 +25088,101 @@
         "detected_at": "2027-01-01T05:31:19.339391Z"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-01T14:32:35.200147Z",
+    "new_titles": [
+      {
+        "id": "movie-1523553",
+        "title": "Dark Horse",
+        "release_date": "2026-06-15"
+      },
+      {
+        "id": "movie-1894748",
+        "title": "Rahul Dua: Allow Me",
+        "release_date": "2027-01-01"
+      },
+      {
+        "id": "tv-337733",
+        "title": "The Fledgling Demon Lord's Starter Shop",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-321826",
+        "title": "Wulin",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-346860",
+        "title": "Strange Fortunes with Kevin Bacon",
+        "release_date": "2027-01-07"
+      },
+      {
+        "id": "movie-1880043",
+        "title": "Judgment House",
+        "release_date": "2027-01-08"
+      },
+      {
+        "id": "movie-1561508",
+        "title": "7 anniversari",
+        "release_date": "2027-01-14"
+      },
+      {
+        "id": "tv-340952",
+        "title": "Strictly on Ice: It Takes Three",
+        "release_date": "2027-01-16"
+      },
+      {
+        "id": "movie-1880322",
+        "title": "Intellectual Power",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1115030",
+        "title": "Animal Friends",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1886643",
+        "title": "Worm",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "movie-1650037",
+        "title": "Rubber Hut",
+        "release_date": "2027-01-24"
+      },
+      {
+        "id": "tv-347271",
+        "title": "Gangista",
+        "release_date": "2027-02-07"
+      },
+      {
+        "id": "movie-1619315",
+        "title": "Medalist Movie",
+        "release_date": "2027-02-19"
+      },
+      {
+        "id": "movie-1642467",
+        "title": "Nikitha",
+        "release_date": "2027-02-19"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1425472",
+        "title": "The Rescue",
+        "old_date": "2027-01-28",
+        "new_date": "2027-01-29",
+        "detected_at": "2027-01-01T14:32:35.192795Z"
+      },
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-25",
+        "new_date": "2027-03-26",
+        "detected_at": "2027-01-01T14:32:35.192817Z"
+      }
+    ]
   }
 ]
