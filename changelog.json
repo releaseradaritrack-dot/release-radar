@@ -25243,5 +25243,64 @@
         "detected_at": "2027-01-01T23:16:31.556803Z"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-02T04:57:05.197279Z",
+    "new_titles": [
+      {
+        "id": "tv-245198",
+        "title": "In a World Filled With Zombies, I'm the Only One They Won't Attack",
+        "release_date": "2027-01-02"
+      },
+      {
+        "id": "tv-313215",
+        "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "release_date": "2027-01-04"
+      },
+      {
+        "id": "tv-344884",
+        "title": "Daniel on Politics",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-344497",
+        "title": "Surviving a Scandal",
+        "release_date": "2027-01-05"
+      },
+      {
+        "id": "tv-344593",
+        "title": "What's Your Plot Twist? With Harlan Coben",
+        "release_date": "2027-01-15"
+      },
+      {
+        "id": "movie-1563758",
+        "title": "The Panic",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-345328",
+        "title": "Dan the Donut Man",
+        "release_date": "2027-01-22"
+      },
+      {
+        "id": "tv-347600",
+        "title": "Tooned Out",
+        "release_date": "2027-03-15"
+      },
+      {
+        "id": "tv-346766",
+        "title": "Bob & Steve",
+        "release_date": "2027-03-26"
+      }
+    ],
+    "date_changes": [
+      {
+        "id": "movie-1266643",
+        "title": "Day Drinker",
+        "old_date": "2027-03-26",
+        "new_date": "2027-03-25",
+        "detected_at": "2027-01-02T04:57:05.189939Z"
+      }
+    ]
   }
 ]
